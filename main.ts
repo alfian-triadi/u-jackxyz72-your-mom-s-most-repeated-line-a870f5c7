@@ -1,5 +1,5 @@
 // Your Mom's Most Repeated Line — the dinner-table sentence, word for word:
-// cold rice, the phone, ruined eyes, and the cook-once rule, in one breath.
+// cold rice, the phone, ruined eyes, and the cook-once rule in one breath.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
